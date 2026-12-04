@@ -12,6 +12,10 @@
 
 ### Pending Fixed
 
+### v1.4.2 - 2026-12-04
+
+- :arrow_up: Update Core Deps
+
 ### v1.4.1 - 2026-11-24
 
 - :arrow_up: Update all GH Action Dependencies to latest versions
